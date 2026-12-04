@@ -7,3 +7,9 @@ Tresor erfasst persönliche Sammlungen und zeigt ihren geschätzten Wert, die Pr
 Öffne nach dem Klonen [tresor-oberflaeche.html](docs/design/tresor-oberflaeche.html) im Browser. Der benachbarte Ordner `_tresor` enthält die benötigten Ressourcen. Für den Prototyp brauchst du weder PHP noch MySQL.
 
 Im Bereich Actions auf GitHub findest du die Syntaxprüfung. [AGENTS.md](AGENTS.md) führt in die Projektdokumentation.
+
+## Lokal starten
+
+Voraussetzung ist PHP 8.5. Starte im Repository-Ordner den Entwicklungsserver mit `php -S 127.0.0.1:8082 dev-router.php`.
+
+Die Startseite ist unter [127.0.0.1:8082/tresor/](http://127.0.0.1:8082/tresor/) erreichbar. Die [Statusroute](http://127.0.0.1:8082/tresor/api/health) bestätigt den PHP-Einstieg. Die [Routenreferenz](docs/routes.md) beschreibt die Antworten.

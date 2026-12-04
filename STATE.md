@@ -1,5 +1,5 @@
-# Arbeitsstand
+# STATE
 
-Grundstruktur und Fachkonzept liegen vor. Kein aktiver Umsetzungsplan.
-
-Der [Plan für das technische Fundament](docs/planning/2026-12-04_technisches-fundament/README.md) ist freigegeben. Bei Beginn der Umsetzung startet Phase 1 mit dem lokalen Einstieg.
+**Aktiver Plan:** `docs/planning/2026-12-04_technisches-fundament/`
+**Phase:** 2/3 — Datenbank und Migrationen (pending)
+**Nächster Schritt:** Lokale MySQL-Konfiguration, Migrationslauf und Datenbankprüfung der Statusroute einrichten.

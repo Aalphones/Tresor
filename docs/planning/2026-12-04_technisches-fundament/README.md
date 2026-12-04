@@ -4,7 +4,7 @@ Status: Freigegeben.
 
 | Phase | Ergebnis | Komplexität | Status |
 |---|---|---|---|
-| [1 · Lokaler Einstieg](phase-1-lokaler-einstieg.md) | PHP-Start, Browser-Startseite, Statusroute und CI | standard | pending |
+| [1 · Lokaler Einstieg](phase-1-lokaler-einstieg.md) | PHP-Start, Browser-Startseite, Statusroute und CI | standard | complete |
 | [2 · Datenbank und Migrationen](phase-2-datenbank.md) | Separates MySQL, ein wiederholbarer Migrationslauf und ein belastbarer Status | heikel | pending |
 | [3 · STRATO und WinSCP](phase-3-strato.md) | Deployment auf der gemeinsamen Domain mit geschütztem App-Bereich | heikel | pending |
 

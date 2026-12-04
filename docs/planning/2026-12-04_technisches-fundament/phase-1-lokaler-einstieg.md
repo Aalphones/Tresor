@@ -12,8 +12,10 @@ Lies den [Kontrakt](README.md#kontrakt), den [Projektkontext](../../PROJECT.md),
 
 ## Checkliste
 
-- [ ] `dev-router.php` am Repo-Root für `/tresor/` anlegen. Nur reguläre, aufgelöste Dateien innerhalb von `web/` ausliefern. `web/index.html` ist die Startseite, alle API-Anfragen gehen an `web/index.php` und von dort an `app/index.php`.
-- [ ] In `app/bootstrap.php` den Namespace `Tresor\\` auf `app/src/` abbilden und die Fehlerbehandlung laden. `app/config.php` liefert Basispfad und Einstellungen. `Request`, `Response` und `Router` unter `app/src/Http/` implementieren und `HealthController` unter `app/src/Http/Health/` anbinden. Die Statusroute bestätigt in dieser Phase die Runtime. Phase 2 ergänzt den Datenbankstatus.
-- [ ] `.github/workflows/ci.yml` um den JS-Pfad unter `web/` ergänzen. README mit Voraussetzungen und `php -S 127.0.0.1:8082 dev-router.php` aktualisieren, Code-Map ergänzen und `docs/routes.md` anlegen.
+- [x] `dev-router.php` am Repo-Root für `/tresor/` anlegen. Nur reguläre, aufgelöste Dateien innerhalb von `web/` ausliefern. `web/index.html` ist die Startseite, alle API-Anfragen gehen an `web/index.php` und von dort an `app/index.php`.
+- [x] In `app/bootstrap.php` den Namespace `Tresor\\` auf `app/src/` abbilden und die Fehlerbehandlung laden. `app/config.php` liefert Basispfad und Einstellungen. `Request`, `Response` und `Router` unter `app/src/Http/` implementieren und `HealthController` unter `app/src/Http/Health/` anbinden. Die Statusroute bestätigt in dieser Phase die Runtime. Phase 2 ergänzt den Datenbankstatus.
+- [x] `.github/workflows/ci.yml` um den JS-Pfad unter `web/` ergänzen. README mit Voraussetzungen und `php -S 127.0.0.1:8082 dev-router.php` aktualisieren, Code-Map ergänzen und `docs/routes.md` anlegen.
 
 ## Report-Back
+
+Status: complete. PHP 8.5.12 hat neun PHP-Dateien geprüft, Node.js 26.4.0 drei JavaScript-Dateien. Die HTTP-Antworten wurden am Code abgeglichen. Der erste GitHub-Actions-Lauf steht aus.

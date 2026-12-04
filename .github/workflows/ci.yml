@@ -26,9 +26,9 @@ jobs:
           git ls-files -z -- '*.php' | while IFS= read -r -d '' file; do
             php -l "$file" || exit 1
           done
-      - name: JavaScript-Syntax des Prototyps prüfen
+      - name: JavaScript-Syntax prüfen
         shell: bash
         run: |
-          git ls-files -z -- 'docs/design/_tresor/*.js' | while IFS= read -r -d '' file; do
+          git ls-files -z -- 'docs/design/_tresor/*.js' 'web/*.js' 'web/*.mjs' | while IFS= read -r -d '' file; do
             node --check "$file" || exit 1
           done
