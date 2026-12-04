@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS schema_migrations (
+    version CHAR(3) CHARACTER SET ascii PRIMARY KEY,
+    applied_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
