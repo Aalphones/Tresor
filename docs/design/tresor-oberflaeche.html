@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tresor · Meine Sammlung</title>
+<link rel="stylesheet" href="_tresor/basis.css">
+<link rel="stylesheet" href="_tresor/tresor.css">
+<link rel="stylesheet" href="_tresor/konto-filter.css">
+<link rel="stylesheet" href="_tresor/detailansicht.css">
+<script defer src="_tresor/katalog.js"></script>
+<script defer src="_tresor/setmotive.js"></script>
+<script defer src="_tresor/tresor.js"></script>
+</head>
+<body class="ui">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="mast"><div class="mast-in">
+<a class="brand" href="#sammlung" aria-label="Tresor – Sammlung"><svg viewBox="0 0 42 45" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M21 2 38 11v22l-17 10L4 33V11Z"/><path d="m4 11 17 10 17-10M21 21v22M12 16l9-5 9 5M12 16v12l9 5 9-5V16"/></svg><span>Tresor</span></a>
+<nav id="nav" aria-label="Hauptnavigation"></nav>
+<div class="end"><button class="demo" data-action="info" aria-label="Informationen zum Entwurf mit Beispieldaten"><i></i>Beispieldaten</button><button class="icon" data-action="theme" id="theme" aria-label="Farbschema wechseln"></button><div class="account-anchor"><button class="icon" id="account-button" aria-label="Kontomenü öffnen" aria-expanded="false" aria-controls="account-menu"></button><nav id="account-menu" class="account-menu" aria-label="Kontomenü" hidden></nav></div></div>
+</div></header>
+<main id="inhalt" tabindex="-1">
+<header class="heading"><div><div class="crumb" id="crumb"></div><h1 id="page-title"></h1></div><button class="primary" data-action="scan" id="scan"></button></header>
+<section id="hero" aria-label="Sammlungsbewertung"></section>
+<section id="workspace" aria-label="Sammlungsinhalt"><div id="list-head"></div><div id="controls"></div><div id="results"></div></section>
+<section id="account-panel" aria-label="Kontoverwaltung" hidden></section>
+</main>
+<footer class="frame"><span>Tresor · Persönliche Sammlung</span><button class="footlink" data-action="info">Entwurfsinfo <span id="breakpoint"></span></button></footer>
+<dialog id="sheet" aria-labelledby="dialog-title"><div class="sheet-head"><h2 id="dialog-title"></h2><button class="icon" data-action="close" aria-label="Schließen" id="closer"></button></div><div id="sheet-content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Für den interaktiven Entwurf bitte JavaScript aktivieren.</noscript>
+</body></html>
