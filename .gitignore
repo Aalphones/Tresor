@@ -3,3 +3,7 @@
 /.env.local
 /app/.env
 /app/.env.local
+/deploy.env
+/app/storage/
+/WinSCP.ini
+/*.winscp

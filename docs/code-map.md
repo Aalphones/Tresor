@@ -1,5 +1,7 @@
 # Code-Map
 
+`deploy.cmd` startet `bin/deploy.ps1`. Die Apache-Regeln liegen in `web/.htaccess`, `app/.htaccess` und für die Wartungsphase in `bin/deploy-maintenance.htaccess`.
+
 Verwende denselben englischen Fachnamen über alle Ebenen. Beispiel für Bestand ist `inventory` im Browser und in den Schnittstellen sowie `Inventory` im PHP-Namespace.
 
 | Feature | Browser | API | MCP | Fachlogik |
