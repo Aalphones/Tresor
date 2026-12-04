@@ -32,9 +32,10 @@ Die Ziele sind `/tresor/` für Oberfläche, API und MCP sowie `/tresor-app/` fü
 
 ## Meilensteine
 
-1. Preise und Metadaten anhand normaler und Foil-Karten und neuer und gebrauchter LEGO-Sets prüfen.
-2. Eine Sammlung mit vollständigen Buchungsabläufen über MCP und Browser nutzbar machen. Lorcana-Katalog und nachweislich nutzbare Preisquellen anbinden.
-3. Den Scanner auf Geräten erproben und weitere Bewertungsquellen schrittweise ergänzen.
+1. Das technische Grundgerüst lokal und auf STRATO betreiben. PHP-Einstieg, Browser-Startseite, MySQL, Migrationen, CI und WinSCP-Deployment nach GARAGE-Vorbild einrichten.
+2. Preise und Metadaten anhand normaler und Foil-Karten und neuer und gebrauchter LEGO-Sets prüfen.
+3. Eine Sammlung mit vollständigen Buchungsabläufen über MCP und Browser nutzbar machen. Lorcana-Katalog und nachweislich nutzbare Preisquellen anbinden.
+4. Den Scanner auf Geräten erproben und weitere Bewertungsquellen schrittweise ergänzen.
 
 ## Offene Fragen
 

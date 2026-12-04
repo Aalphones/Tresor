@@ -125,6 +125,8 @@ STRATO nennt Python-CGI ab Hosting Basic. Für den Scanner genügt das Ausliefer
 
 ## Empfohlener erster Schnitt
 
+Die Reihenfolge der Meilensteine steht im [Projektkontext](../PROJECT.md). Das technische Fundament geht den folgenden fachlichen Schritten voraus.
+
 1. **Preisquellen belegen.** Mit einer normalen und einer Foil-Karte sowie je einem neuen und gebrauchten LEGO-Set den Weg von der Produktkennung bis zum angezeigten Preis durchspielen. Metadaten wie Seltenheit und EOL separat auf Herkunft und Abdeckung prüfen. Ein fehlender Anbieterzugang bleibt als offene Integration sichtbar.
 2. **Eine Sammlung vollständig nutzbar machen.** Alle Kategorien über MCP verwalten, einschließlich Abgängen, Korrekturen und Prüfqueue. Den vollständigen Lorcana-Katalog mit Kartendetails, Vorschaubildern und zuschaltbaren Fehlkarten integrieren. Automatische Preise zuerst für die erfolgreich geprüften Karten- und LEGO-Quellen aktivieren. Bestand, optionale Käufe, Fotos, Filter, Preisverlauf und Summen stehen im Browser und im Gespräch zur Verfügung.
 3. **Scanner und weitere Bewertungen ergänzen.** Kameraprototyp auf echten Geräten erproben, dann den bestätigten Treffer in denselben Buchungsablauf übernehmen. Münzkurse und weitere Preisquellen einzeln anschließen, sobald Daten und Vergleichbarkeit belegt sind.

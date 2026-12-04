@@ -2,4 +2,4 @@
 
 Grundstruktur und Fachkonzept liegen vor. Kein aktiver Umsetzungsplan.
 
-Nächster Schritt ist der erste Plan aus [Projektkontext](docs/PROJECT.md) und [Fachkonzept](docs/design/tresor-fachkonzept.md).
+Der [Plan für das technische Fundament](docs/planning/2026-12-04_technisches-fundament/README.md) ist freigegeben. Bei Beginn der Umsetzung startet Phase 1 mit dem lokalen Einstieg.
